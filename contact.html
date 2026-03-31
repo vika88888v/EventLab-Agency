@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакти — EventLab</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-a"></div><div class="bg-orb orb-b"></div>
+  <header class="site-header glass"><div class="container nav-wrap"><a href="index.html" class="brand"><img src="assets/logo.svg" alt="EventLab" /></a><button class="nav-toggle" aria-label="Відкрити меню"><span></span><span></span><span></span></button><nav class="site-nav"><a href="index.html">Головна</a><a href="services.html">Послуги</a><a class="active" href="contact.html">Контакти</a><a class="btn btn-sm" href="#form">Отримати прорахунок</a></nav></div></header>
+  <main>
+    <section class="section top-space"><div class="container contact-grid"><div class="reveal"><p class="eyebrow">Зв’яжіться з нами</p><h1>Залиште заявку — ми організуємо святкування під ваш бюджет</h1><p class="lead">Напишіть кілька деталей про подію, і ми запропонуємо формат, який підходить саме вам</p><div class="contact-note glass"><p><strong>Відповідаємо протягом 1–2 годин</strong></p><p>Напишіть або залиште заявку — підкажемо формат, бюджет і варіанти реалізації.</p><p><strong>Email:</strong> <a href="mailto:eventlab@gmail.com">eventlab@gmail.com</a></p></div></div><div class="reveal delay-1 contact-image-wrap"><img class="contact-image" src="assets/contact-event-photo.jpg" alt="Подія EventLab" /></div></div></section>
+    <section class="section"><div class="container form-wrap" id="form"><form class="form-card glass" onsubmit="event.preventDefault(); alert('Дякуємо! Це demo-форма.');"><div class="form-grid"><label><span>Ім’я</span><input type="text" placeholder="Ваше ім’я" required></label><label><span>Телефон</span><input type="tel" placeholder="Ваш номер" required></label><label><span>Тип події</span><select required><option value="">Оберіть формат</option><option>Камерне весілля</option><option>Нестандартний день народження</option><option>Вечірка під ключ</option><option>Потрібна консультація</option></select></label><label><span>Дата</span><input type="date" required></label><label><span>Бюджет</span><input type="text" placeholder="Наприклад: 30 000–50 000 грн"></label><label class="full"><span>Коментар</span><textarea rows="5" placeholder="Коротко опишіть вашу подію"></textarea></label></div><button class="btn" type="submit">Надіслати заявку</button></form></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-wrap"><p>© Закирнична Вікторія, 2026 · vicchesss@gmail.com</p><p>EventLab</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
